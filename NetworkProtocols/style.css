@@ -1,0 +1,58 @@
+*{box-sizing:border-box}
+body{margin:0;color:#1c293b;font:16px/1.6 Arial,sans-serif;--blue:#235bdc;--line:#e3e8ef}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+header,.brand,nav,.menu,label,.links{display:flex;align-items:center}
+header{height:72px;border-bottom:1px solid var(--line);padding:0 3.6%;gap:6%;position:sticky;top:0;background:white;z-index:2}
+.brand{font-size:21px;color:#142138;font-weight:bold;letter-spacing:-.6px;gap:11px}
+.brand svg{width:29px}
+nav{height:100%;gap:30px}
+nav a{display:grid;align-items:center;height:100%;border-bottom:2px solid transparent;padding-top:2px;color:#465366;font-size:15px}
+nav .on{border-color:var(--blue);color:var(--blue)}
+.source{margin-left:auto;font-size:14px}
+.shell{display:grid;grid-template-columns:clamp(244px,22vw,325px) minmax(0,1fr);max-width:1550px;margin:auto}
+aside{background:#f8f9fc;border-right:1px solid var(--line);position:sticky;top:72px;height:calc(100vh - 72px);overflow:auto;padding:28px 24px;scrollbar-width:thin}
+.menu{justify-content:space-between;font-size:18px}
+small,kbd{color:#66758c;font-size:13px;margin-left:4px}
+#toggle{display:none}
+label{background:white;border:1px solid #d9e1ee;margin:16px 0 27px;border-radius:7px;padding:9px 11px;gap:8px;color:#738098}
+input{width:0;flex:1;font:14px Arial;outline:0;border:0}
+label:focus-within{border-color:var(--blue)}
+summary{cursor:pointer;font-size:12px;text-transform:uppercase;color:#62728a;letter-spacing:1px;font-weight:bold;list-style:none;margin:21px 8px 7px}
+summary:after{content:'+';float:right;font-size:16px}
+details[open] summary:after{content:'−'}
+#list a{display:block;padding:7px 12px;border-radius:6px;font-size:15px;color:#35465c}
+#list a:hover{background:#edf2fc;text-decoration:none}
+#list a.on{color:var(--blue);background:#e4edff;font-weight:bold}
+main{padding:42px 6% 72px;max-width:950px;width:100%;margin:0 auto}
+.meta{color:var(--blue);font-size:14px;font-weight:600}
+.meta span{color:#99afd7;margin:0 9px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(32px,4vw,48px);letter-spacing:-1.4px;line-height:1.2;margin:9px 0 4px;overflow-wrap:anywhere}
+.full{font-size:17px;color:#627188}
+.lead{font-size:18px;line-height:1.6;margin:20px 0 28px;color:#25364e}
+article .lead{border-bottom:1px solid var(--line);padding-bottom:27px}
+h2{font-size:23px;letter-spacing:-.4px;line-height:1.32}
+h3{font-size:17px;line-height:1.5}
+p{margin-top:4px;color:#3e4f66;overflow-wrap:anywhere}
+ol{list-style:none;padding:0;counter-reset:step;margin:20px 0 32px}
+li{padding-left:46px;position:relative;margin:20px 0;counter-increment:step}
+li:before{content:counter(step);position:absolute;left:0;top:-1px;display:grid;place-items:center;border-radius:50%;height:30px;width:30px;background:#edf3ff;color:var(--blue);font-weight:bold;font-size:14px}
+section{margin:26px 0;padding-top:24px;border-top:1px solid var(--line)}
+section p{margin-top:9px}
+.result{border:0;border-left:3px solid var(--blue);background:#f4f8ff;padding:18px 22px}
+.result h2{font-size:19px}
+.links{flex-wrap:wrap;gap:8px 20px;margin-top:10px;font-size:15px}
+footer{margin-top:35px;border-top:1px solid var(--line);padding-top:19px;font-size:13px;color:#64758e}
+table{width:100%;border-collapse:collapse;text-align:left;font-size:15px}
+td,th{padding:13px 9px;border-bottom:1px solid var(--line)}
+.scroll{overflow:auto}
+@media(max-width:1000px){.source{display:none}header{justify-content:space-between}main{padding:34px 5%}}
+@media(max-width:800px){
+header{height:auto;flex-wrap:wrap;gap:6px;padding:10px 5% 0;position:static}
+.brand{font-size:19px}.brand svg{height:30px;width:24px}
+nav{width:100%;height:42px;gap:22px}nav a{font-size:14px}
+.shell{display:block}aside{height:auto;position:static;padding:11px 5%;border-bottom:1px solid var(--line)}
+.menu{font-size:16px}#toggle{display:block;color:var(--blue);font-size:15px;border:0;background:none}
+#catalog,kbd{display:none}#catalog.open{display:block}main{padding:22px 5% 40px}.lead{font-size:17px}li{padding-left:38px}td,th{padding:10px 5px;font-size:13px}td{overflow-wrap:anywhere}
+}
