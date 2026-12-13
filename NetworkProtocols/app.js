@@ -44,7 +44,7 @@ function render(){
     <div class="scroll"><table><thead><tr><th>Сценарий</th><th>Записей</th><th>Результат</th></tr></thead>
     <tbody>${records.map(x=>`<tr><td><a href="${href(x.name)}">${x.name}</a></td><td>${x.count}</td><td>${x.result}</td></tr>`).join('')}</tbody></table></div>`
   }
-  main.insertAdjacentHTML('beforeend','<footer>По материалам <a href="https://protocol-explorer-alpha.vercel.app/" target="_blank" rel="noopener">Protocol Explorer ↗</a>. Значения относятся к учебным сценариям симулятора. Этапы сгруппированы по смыслу.</footer>')
+  main.insertAdjacentHTML('beforeend','<footer>Источник материалов: <a href="https://protocol-explorer-alpha.vercel.app/" target="_blank" rel="noopener noreferrer">Protocol Explorer</a></footer>')
   window.scrollTo(0,0)
   const active=$('#list .on')
   if(active&&active.offsetParent)$('aside').scrollTop=Math.max(0,active.offsetTop-$('aside').clientHeight+85)
